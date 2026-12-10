@@ -18,6 +18,7 @@ I've been working remote since 2013, though I've appreciated working once a week
 
 *TypeScript, React, Svelte, MySQL*
 
+- For a law firm with hundreds of partners: feature development for their in-house document generation/client portal tool, including building a generalized document preparation component
 - For a printed circuit board manufacturer: developed a purchasing system to order the parts needed to satisfy a bill of materials from multiple vendors, optimizing for price, lead time, attrition, etc.
 - For an arborist: developed an instant estimate system for lead generation
 
